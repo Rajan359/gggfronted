@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Users</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>User List  all  records</h1>
+  <table border="2px">
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Name</th>
+      <th>Username</th>
+      <th>Email</th>
+      <th>Password</th>
+      <th>Created_by</th>
+      <th>is_active</th>
+      <th>soft_delete</th>
+      <th>modified_date</th>
+         
+
+    </tr>
+  </thead>
+
+  <tbody id="onetwo">
+
+  
+  </tbody> 
+
+</table>
+<div id="searchbar">
+<form action="" method="post">
+  <label for="username">Username:</label>
+<input type="text" placeholder="username" id="searchinput" autocomplete="off">
+<button type="submit">Restore All</button>
+<button type="delete" onclick="deleteAllUsers()">DeleteAll</button>
+</form>
+
+</div>
+     
+    <script src="script.js"></script>
+</body>
+</html>

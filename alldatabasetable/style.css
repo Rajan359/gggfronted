@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f2f2;
+    text-align: center;
+}
+
+h1 {
+    color: #0e0404;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: rgb(15, 12, 12);
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.user-card {
+    background: white;
+    margin: 10px auto;
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 10px 10px 5px rgba(0,0,0,0.2);
+}
+#searchbar {
+    margin-top: 210px;
+    margin-left: -600px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
